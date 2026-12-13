@@ -135,7 +135,7 @@
           "sub": "the agent waits",
           "texto": [
             "A gate is not \"the agent tells you and keeps going.\" The agent stops, hands over what it did, and only continues after your yes.",
-            "At INEMA, the drafts for pillar pages 2 and 3 sat at gate 2 (about 3,150 and 2,450 words) and were only published on 9/24, after review."
+            "At ARCKHÉ AI, the drafts for pillar pages 2 and 3 sat at gate 2 (about 3,150 and 2,450 words) and were only published on 9/24, after review."
           ],
           "exemplo": {
             "rot": "A rule that works",
@@ -287,12 +287,12 @@
       "links": [
         {
           "t": "inemaSEO method: the machine with agents",
-          "href": "https://github.com/inematds/inemaseo-metodo/blob/main/docs/METODO.md",
+          "href": "https://github.com/linnoff88-dev/inemaseo-metodo/blob/main/docs/METODO.md",
           "icone": "camadas"
         },
         {
           "t": "Quality checklist (16 items)",
-          "href": "https://github.com/inematds/inemaseo-metodo/blob/main/docs/CHECKLIST.md",
+          "href": "https://github.com/linnoff88-dev/inemaseo-metodo/blob/main/docs/CHECKLIST.md",
           "icone": "check"
         },
         {

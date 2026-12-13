@@ -84,14 +84,14 @@
     },
     {
       "tipo": "passos",
-      "titulo": "Cómo lo hace INEMA en lote",
+      "titulo": "Cómo lo hace ARCKHÉ AI en lote",
       "sub": "Toca cada paso.",
       "passos": [
         {
           "titulo": "La llamada",
           "sub": "codex exec",
           "texto": [
-            "El generador de textos de noticias de INEMA llama al Codex con el pedido por la entrada estándar, sandbox de solo lectura, sesión efímera y salida en un archivo. Cierra la entrada después de mandar el pedido: sin eso el proceso se queda esperando.",
+            "El generador de textos de noticias de ARCKHÉ AI llama al Codex con el pedido por la entrada estándar, sandbox de solo lectura, sesión efímera y salida en un archivo. Cierra la entrada después de mandar el pedido: sin eso el proceso se queda esperando.",
             "En Claude Code, el mismo pedido corre en la carpeta del proyecto, con el AGENTS.md prohibiendo escribir fuera de la carpeta de salida."
           ]
         },
@@ -137,7 +137,7 @@
           "conteudo": "// pasa cada ítem de la ficha por el control (usa validar_extracao.mjs como biblioteca)\nimport fs from 'node:fs'\nimport { apoiada, numerosNaFonte, tituloNaFonte } from './validar_extracao.mjs'\nconst [fonteArq, fichaArq] = process.argv.slice(2)\nconst fonte = fs.readFileSync(fonteArq, 'utf8')\nconst ficha = JSON.parse(fs.readFileSync(fichaArq, 'utf8'))\nlet validos = 0\nfor (const m of ficha.estrutura || []) {\n  const ok = tituloNaFonte(m.titulo, fonte) && numerosNaFonte(m.detalhe || '', fonte)\n  console.log(`${ok ? '✓' : '✗ descarta'}  módulo: ${m.titulo}`)\n  if (ok) validos++\n}\nfor (const campo of ['aprende', 'publico', 'constroi']) {\n  for (const f of ficha[campo] || []) {\n    const ok = apoiada(f, fonte) && numerosNaFonte(f, fonte)\n    console.log(`${ok ? '✓' : '✗ descarta'}  ${campo}: ${f}`)\n  }\n}\nconsole.log(validos >= 3 ? `ficha enriquecida (${validos} módulos válidos)` : `não publica como enriquecida (${validos} módulos válidos)`)"
         },
         {
-          "rot": "primeiroJson (del generador de textos de INEMA)",
+          "rot": "primeiroJson (del generador de textos de ARCKHÉ AI)",
           "icone": "chip",
           "conteudo": "function primeiroJson(txt) {\n  const ini = txt.indexOf('{')\n  let prof = 0, str = false, esc = false\n  for (let i = ini; i < txt.length; i++) {\n    const c = txt[i]\n    if (str) { if (esc) esc = false; else if (c === '\\\\') esc = true; else if (c === '\"') str = false; continue }\n    if (c === '\"') str = true\n    else if (c === '{') prof++\n    else if (c === '}' && --prof === 0) return JSON.parse(txt.slice(ini, i + 1))\n  }\n  throw new Error('JSON incompleto')\n}"
         }
@@ -261,17 +261,17 @@
       "links": [
         {
           "t": "validar_extracao.mjs (traba anti-invención)",
-          "href": "https://github.com/inematds/inemaseo-metodo/blob/main/tools/validar_extracao.mjs",
+          "href": "https://github.com/linnoff88-dev/inemaseo-metodo/blob/main/tools/validar_extracao.mjs",
           "icone": "portao"
         },
         {
           "t": "Prompt de ficha extractiva",
-          "href": "https://github.com/inematds/inemaseo-metodo/blob/main/templates/prompt-ficha-extrativa.md",
+          "href": "https://github.com/linnoff88-dev/inemaseo-metodo/blob/main/templates/prompt-ficha-extrativa.md",
           "icone": "chat"
         },
         {
           "t": "Curso 2, clase 5: fichas con datos reales",
-          "href": "https://inematds.github.io/formacao-inemaseo-conteudo-v72/es/aulas/fichas-dado-real/",
+          "href": "https://linnoff88-dev.github.io/arckhe-formacao-seo-agentes-v72/formacao-inemaseo-conteudo-v72/es/aulas/fichas-dado-real/",
           "icone": "arquivo"
         }
       ]

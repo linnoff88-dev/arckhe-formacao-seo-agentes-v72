@@ -119,7 +119,7 @@
           "sub": "without paying",
           "texto": [
             "For your own site: crawl4ai (Apache-2.0), Scrapy, and Crawlee crawl and convert to text. Scrapling (BSD-3) gets around anti-bot protections; use it only on your own site or with permission.",
-            "INEMA's open tools for your site are in the inemaseo-sistemas repository, taught in course 7."
+            "ARCKHÉ AI's open tools for your site are in the inemaseo-sistemas repository, taught in course 7."
           ]
         }
       ]
@@ -259,12 +259,12 @@
       "links": [
         {
           "t": "inemaSEO systems: open tools for your site",
-          "href": "https://github.com/inematds/inemaseo-sistemas",
+          "href": "https://github.com/linnoff88-dev/inemaseo-sistemas",
           "icone": "terminal"
         },
         {
           "t": "Course 7: Systems, build your own open Semrush",
-          "href": "https://inematds.github.io/formacao-inemaseo-sistemas-v72/en/",
+          "href": "https://linnoff88-dev.github.io/arckhe-formacao-seo-agentes-v72/formacao-inemaseo-sistemas-v72/en/",
           "icone": "camadas"
         },
         {

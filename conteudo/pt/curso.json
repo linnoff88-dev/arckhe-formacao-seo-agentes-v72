@@ -1,22 +1,22 @@
 {
   "id": "formacao-inemaseo-agentes-v72",
   "lang": "pt-BR",
-  "url": "https://inematds.github.io/formacao-inemaseo-agentes-v72/",
+  "url": "https://linnoff88-dev.github.io/arckhe-formacao-seo-agentes-v72/",
   "nome": "inemaSEO 5 — Com Agentes: Claude Code e Codex fazendo o trabalho repetitivo",
   "sub": "Formação inemaSEO · curso 5 de 7",
   "icone": "lupa",
   "volta": {
     "t": "Área inemaSEO",
-    "href": "https://eventos.inema.pro/inemaseo/"
+    "href": "https://eventos.arckhe.pro/inemaseo/"
   },
   "lado_card": {
     "rot": "Formação inemaSEO",
     "t": "Curso 5 de 7",
     "texto": "Com agentes fazendo o repetitivo e portões no lugar, o curso 6 ensina a levar o método a clientes: diagnóstico, plano, entrega e relatório.",
     "link": "Ir para o curso 6",
-    "href": "https://inematds.github.io/formacao-inemaseo-profissional-v72/"
+    "href": "https://linnoff88-dev.github.io/arckhe-formacao-seo-agentes-v72/formacao-inemaseo-profissional-v72/"
   },
-  "rodape": "INEMA.CLUB · conteúdo aberto e gratuito · formato INEMA Learning v7.2 · <a href=\"https://eventos.inema.pro/inemaseo/\">eventos.inema.pro/inemaseo</a> · <a href=\"https://github.com/inematds/inemaseo-metodo\">método inemaSEO (MIT)</a> · <a href=\"https://inema.club/\">inema.club</a>",
+  "rodape": "ARCKHÉ AI · conteúdo aberto e gratuito · formato ARCKHÉ AI Learning v7.2 · <a href=\"https://eventos.arckhe.pro/inemaseo/\">eventos.arckhe.pro/inemaseo</a> · <a href=\"https://github.com/linnoff88-dev/inemaseo-metodo\">método inemaSEO (MIT)</a> · <a href=\"https://arckhe/\">arckhe</a>",
   "videos": {},
   "inicio": {
     "kicker": "Formação inemaSEO · curso 5 de 7 · 8 aulas",
@@ -25,7 +25,7 @@
     "cta": "Começar pela aula 1",
     "cta2": {
       "t": "Ver a área inemaSEO",
-      "href": "https://eventos.inema.pro/inemaseo/"
+      "href": "https://eventos.arckhe.pro/inemaseo/"
     },
     "capa_alt": "Desenvolvedora numa mesa de madeira anota uma lista de verificação no caderno ao lado de um notebook com o terminal aberto.",
     "numeros": [
@@ -60,7 +60,7 @@
           "<b>1 Fundação</b>, <b>2 Conteúdo</b> e <b>3 Medição</b>: o alicerce, as páginas com dado próprio e o número que importa. Este curso automatiza o que eles ensinam a fazer à mão.",
           "<b>4 Nas IAs</b>: painéis oficiais de IA e a bateria de perguntas.",
           "<b>5 Com Agentes</b> (este curso): agentes fazendo o repetitivo, com portões. <b>6 Profissional</b>: o método como serviço para clientes. <b>7 Sistemas</b>: as 5 ferramentas abertas do inemaseo-sistemas, o seu Semrush aberto.",
-          "Todos seguem o <a href=\"https://github.com/inematds/inemaseo-metodo\">método inemaSEO</a>, aberto (MIT), aplicado no portal, no site de notícias e no de eventos do INEMA."
+          "Todos seguem o <a href=\"https://github.com/linnoff88-dev/inemaseo-metodo\">método inemaSEO</a>, aberto (MIT), aplicado no portal, no site de notícias e no de eventos do ARCKHÉ AI."
         ]
       }
     ]

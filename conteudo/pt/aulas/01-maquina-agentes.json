@@ -50,7 +50,7 @@
         {"titulo": "Um agente, várias funções", "sub": "não precisa de sete robôs",
          "texto": ["As sete funções podem ser o mesmo agente, com pedidos diferentes. O que importa é a ordem e os portões, não quantos programas rodam.", "Comece com uma função só (o auditor, na aula 2) e acrescente as outras quando a anterior estiver confiável."]},
         {"titulo": "O portão é parada de verdade", "sub": "o agente espera",
-         "texto": ["Portão não é \"o agente avisa e segue\". O agente para, entrega o que fez e só continua depois do seu sim.", "No INEMA, os rascunhos dos pilares 2 e 3 ficaram parados no portão 2 (cerca de 3.150 e 2.450 palavras) e só foram publicados em 24/09, depois da revisão."],
+         "texto": ["Portão não é \"o agente avisa e segue\". O agente para, entrega o que fez e só continua depois do seu sim.", "No ARCKHÉ AI, os rascunhos dos pilares 2 e 3 ficaram parados no portão 2 (cerca de 3.150 e 2.450 palavras) e só foram publicados em 24/09, depois da revisão."],
          "exemplo": {"rot": "Regra que funciona", "texto": "Tudo que sai do site (push, aviso a buscador, e-mail) ou que gasta dinheiro passa por um portão."}},
         {"titulo": "O AGENTS.md", "sub": "regras escritas, lidas sempre",
          "texto": ["Claude Code e Codex leem um arquivo de instruções na raiz do projeto antes de trabalhar (o Claude Code lê o CLAUDE.md; o Codex, o AGENTS.md). Escreva ali o que o agente faz, o que ele nunca faz sozinho e como trabalha em lote.", "Cada falha corrigida vira uma regra nova nesse arquivo. A aula 8 mostra as falhas reais que viraram regra."]}
@@ -120,8 +120,8 @@
       "tipo": "links",
       "titulo": "Para ir além",
       "links": [
-        {"t": "Método inemaSEO: a máquina com agentes", "href": "https://github.com/inematds/inemaseo-metodo/blob/main/docs/METODO.md", "icone": "camadas"},
-        {"t": "Checklist de qualidade (16 itens)", "href": "https://github.com/inematds/inemaseo-metodo/blob/main/docs/CHECKLIST.md", "icone": "check"},
+        {"t": "Método inemaSEO: a máquina com agentes", "href": "https://github.com/linnoff88-dev/inemaseo-metodo/blob/main/docs/METODO.md", "icone": "camadas"},
+        {"t": "Checklist de qualidade (16 itens)", "href": "https://github.com/linnoff88-dev/inemaseo-metodo/blob/main/docs/CHECKLIST.md", "icone": "check"},
         {"t": "Google: conteúdo gerado com IA (inglês)", "href": "https://developers.google.com/search/docs/fundamentals/using-gen-ai-content", "icone": "robo"}
       ]
     }

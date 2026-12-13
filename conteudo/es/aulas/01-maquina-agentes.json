@@ -135,7 +135,7 @@
           "sub": "el agente espera",
           "texto": [
             "Una compuerta no es \"el agente avisa y sigue\". El agente se detiene, entrega lo que hizo y solo continúa después de tu sí.",
-            "En INEMA, los borradores de los pilares 2 y 3 quedaron detenidos en la compuerta 2 (cerca de 3.150 y 2.450 palabras) y solo se publicaron el 24/09, después de la revisión."
+            "En ARCKHÉ AI, los borradores de los pilares 2 y 3 quedaron detenidos en la compuerta 2 (cerca de 3.150 y 2.450 palabras) y solo se publicaron el 24/09, después de la revisión."
           ],
           "exemplo": {
             "rot": "Regla que funciona",
@@ -287,12 +287,12 @@
       "links": [
         {
           "t": "Método inemaSEO: la máquina con agentes",
-          "href": "https://github.com/inematds/inemaseo-metodo/blob/main/docs/METODO.md",
+          "href": "https://github.com/linnoff88-dev/inemaseo-metodo/blob/main/docs/METODO.md",
           "icone": "camadas"
         },
         {
           "t": "Checklist de calidad (16 ítems)",
-          "href": "https://github.com/inematds/inemaseo-metodo/blob/main/docs/CHECKLIST.md",
+          "href": "https://github.com/linnoff88-dev/inemaseo-metodo/blob/main/docs/CHECKLIST.md",
           "icone": "check"
         },
         {

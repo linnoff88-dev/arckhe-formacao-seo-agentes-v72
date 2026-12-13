@@ -2,7 +2,7 @@
 
 Curso 5 de 6 da Formação inemaSEO. Público: quem fez os cursos 1–3, ou técnico que usa o terminal e quer agentes fazendo o SEO repetitivo com segurança. Ordem: 1 → 2 → 3 → 4 → 5 → 6 (lado_card → curso 6 `formacao-inemaseo-profissional-v72`).
 
-Fontes (não alteradas): `~/projetos/inemaseo-metodo` (docs/METODO.md "A máquina com agentes", docs/CHECKLIST.md, templates/prompt-ficha-extrativa.md, tools/auditoria.sh, link_de_volta.py, validar_extracao.mjs, avisar_buscadores.sh, gsc_semanal.py), `~/projetos/inemaseo` (FALHAS.md, docs/HISTORICO.md, PROXIMOS_PASSOS.md, scripts/gsc_relatorio_semanal.py, reports/semana-2026-10-11.md; nunca ACESSOS.md nem ids), `~/projetos/inemanews/scripts/gera-textos.mjs` (chamada do Codex + primeiroJson), `~/projetos/claude-seo` (README: núcleo grátis; DataForSEO pago), `~/projetos/execucao-longa` (templates/goal.md: comando → saída esperada, escala 0–4), `wifi/longrun/2026-10-19-formacao-inemaseo-v72/` (SISTEMAS-SEO-FERRAMENTAS.md, REVISAO §4.1–4.2). Números do INEMA só da lista "Casos reais" do BRIEF.
+Fontes (não alteradas): `~/projetos/inemaseo-metodo` (docs/METODO.md "A máquina com agentes", docs/CHECKLIST.md, templates/prompt-ficha-extrativa.md, tools/auditoria.sh, link_de_volta.py, validar_extracao.mjs, avisar_buscadores.sh, gsc_semanal.py), `~/projetos/inemaseo` (FALHAS.md, docs/HISTORICO.md, PROXIMOS_PASSOS.md, scripts/gsc_relatorio_semanal.py, reports/semana-2026-10-11.md; nunca ACESSOS.md nem ids), `~/projetos/inemanews/scripts/gera-textos.mjs` (chamada do Codex + primeiroJson), `~/projetos/claude-seo` (README: núcleo grátis; DataForSEO pago), `~/projetos/execucao-longa` (templates/goal.md: comando → saída esperada, escala 0–4), `wifi/longrun/2026-10-19-formacao-inemaseo-v72/` (SISTEMAS-SEO-FERRAMENTAS.md, REVISAO §4.1–4.2). Números do ARCKHÉ AI só da lista "Casos reais" do BRIEF.
 
 ## As 8 aulas
 
@@ -33,13 +33,13 @@ Aula 8 fecha com `mapa` (4 degraus: máquina, auditor+extração, lote+meta, rot
 Somas: direto 2+2+2 = 6; desvio 1+1+2+2 = 6 (não passa do direto). Máximo = 6.
 
 ## Saídas reais capturadas (19/10/2026, scratchpad)
-- `auditoria.sh https://www.inema.club` (só leitura, site público): redirecionamentos 308, robots.txt com ClaudeBot no grupo de busca, sitemaps.
+- `auditoria.sh https://linnoff88-dev.github.io/arckhe-formacao-seo-agentes-v72/arckhe-formacao-seo-agentes-v72` (só leitura, site público): redirecionamentos 308, robots.txt com ClaudeBot no grupo de busca, sitemaps.
 - `link_de_volta.py mapa.json` em 4 repos de teste: DRY / PULA (sujo) / OK já tinha / DRY em landing.html (meta refresh), e `--apply`.
 - `codex exec ... --sandbox read-only` com o prompt extrativo numa fonte de exemplo (curso de cerâmica): 4/4 módulos válidos; o mesmo texto com pedido "atraente" inventou "24 horas" e reescreveu títulos → 0 módulos válidos.
 
 ## Decisões tomadas sozinho
 - Aula 3 complementa a aula 5 do curso 2 (que ensina o prompt e a trava): aqui o foco é a chamada pela assinatura, o primeiro JSON e o "descarta, não conserta" no lote; o script `valida-ficha.mjs` é um modelo que só usa a biblioteca documentada do `validar_extracao.mjs`.
-- Aula 5 usa o `goal.md` do repo aberto `execucao-longa` (INEMA) como formato da meta; "legibilidade > 70" do material de terceiros não entra.
+- Aula 5 usa o `goal.md` do repo aberto `execucao-longa` (ARCKHÉ AI) como formato da meta; "legibilidade > 70" do material de terceiros não entra.
 - Aula 7 cita `inemaseo-sistemas` e o curso 7 como aprofundamento, sem ensinar os comandos deles. Preços só do README do claude-seo (DataForSEO) e das páginas lidas em 19/10 (Firecrawl, Apify), com "confira no site".
 - Números das FALHAS fora da lista "Casos reais" (548, 65, 205/204) não entram; a falha é contada sem o número.
 - Aula 6: o `gsc_relatorio_semanal.py` está no repo privado `inemaseo`; o curso ensina o `gsc_semanal.py` público + o relatório montado pelo agente, e mostra trecho do relatório real (só números da lista).
